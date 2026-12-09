@@ -1,0 +1,20 @@
+# Daftar kebutuhan library untuk proyek PlantCare Vision (Python 3.10)
+# Catatan: sqlite3 sudah menjadi modul bawaan Python, sehingga tidak perlu ditulis di sini.
+
+# Framework antarmuka web
+streamlit>=1.32.0
+
+# Kecerdasan Buatan & Deep Learning (CNN MobileNetV2)
+tensorflow>=2.15.0
+
+# Pemrosesan gambar & akses kamera
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Pengolahan data & visualisasi grafik
+numpy>=1.26.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+
+# Evaluasi performa model AI (confusion matrix, akurasi, dll.)
+scikit-learn>=1.3.0
